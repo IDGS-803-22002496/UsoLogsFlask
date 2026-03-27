@@ -1,0 +1,32 @@
+2026-03-26 18:37:39 INFO: === APLICACIÓN INICIADA ===
+2026-03-26 18:37:39 INFO: Usuario creado: José Osvaldo Muñoz Olivares (jose@example.com)
+2026-03-26 18:37:39 INFO: Usuario creado: Administrador Sistema (admin@example.com)
+2026-03-26 18:37:39 INFO: Roles asignados correctamente
+2026-03-26 18:41:24 INFO: === APLICACIÓN INICIADA ===
+2026-03-26 18:41:25 INFO: Roles asignados correctamente
+2026-03-26 18:41:27 INFO: === APLICACIÓN INICIADA ===
+2026-03-26 18:41:28 INFO: Roles asignados correctamente
+2026-03-26 18:41:43 INFO: Página de inicio cargada
+2026-03-26 18:41:54 INFO: Página de inicio cargada
+2026-03-26 19:08:48 INFO: Intento de login - Email: jose@example.com
+2026-03-26 19:08:49 INFO: Acceso a perfil - Usuario ID: 1 - Email: jose@example.com - Nombre: José Osvaldo Muñoz Olivares
+2026-03-26 19:09:00 INFO: Página de inicio cargada
+2026-03-26 19:09:05 INFO: Acceso a perfil - Usuario ID: 1 - Email: jose@example.com - Nombre: José Osvaldo Muñoz Olivares
+2026-03-26 19:09:08 INFO: Página de inicio cargada
+2026-03-26 19:09:09 INFO: Acceso a perfil - Usuario ID: 1 - Email: jose@example.com - Nombre: José Osvaldo Muñoz Olivares
+2026-03-26 19:09:12 INFO: Página de inicio cargada
+2026-03-26 19:09:15 INFO: Página de inicio cargada
+2026-03-26 19:10:17 INFO: Intento de registro - Email: adamari@gmail.com, Nombre: Adamari Guadalupe Ramírez Arroyo
+2026-03-26 19:10:30 INFO: Intento de login - Email: adamari@gmail.com
+2026-03-26 19:10:30 INFO: Acceso a perfil - Usuario ID: 3 - Email: adamari@gmail.com - Nombre: Adamari Guadalupe Ramírez Arroyo
+2026-03-26 19:10:38 INFO: Página de inicio cargada
+2026-03-26 19:10:46 INFO: Página de inicio cargada
+2026-03-26 19:10:55 INFO: Página de inicio cargada
+2026-03-26 19:11:19 INFO: Página de inicio cargada
+2026-03-26 19:12:01 INFO: Página de inicio cargada
+2026-03-26 19:12:19 INFO: Página de inicio cargada
+2026-03-26 19:15:47 INFO: Página de inicio cargada
+2026-03-26 19:16:36 INFO: Intento de registro - Email: osvaldo@gmail.com, Nombre: José Osvaldo Muñoz Olivares
+2026-03-26 19:16:53 INFO: Intento de login - Email: osvaldo@gmail.com
+2026-03-26 19:16:53 INFO: Acceso a perfil - Usuario ID: 4 - Email: osvaldo@gmail.com - Nombre: José Osvaldo Muñoz Olivares
+2026-03-26 19:17:02 INFO: Página de inicio cargada

@@ -1,0 +1,8 @@
+flask
+flask-security-too
+flask-sqlalchemy
+flask-admin
+email-validator
+mysqlclient
+flask-marshmallow
+bcrypt
